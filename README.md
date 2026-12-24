@@ -39,7 +39,7 @@ from swift import SwiftModel
 model = SwiftModel.from_pretrained(model_id_or_path="<模型目录或仓库>")
 ```
 
-发布包与训练复现材料见 Releases。
+完整自包含权重（safetensors 分片 + config + tokenizer）与校验信息见本仓库 Releases v1.0.0 资产；ModelScope 同名仓库同步发布。
 
 ## 支持方
 
